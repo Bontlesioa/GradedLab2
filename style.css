@@ -1,0 +1,57 @@
+body {
+  font-family: Comic Sans MS;
+  border: 2px solid black;
+}
+.id {
+  background-color: yellow;
+  border: 2px solid black;
+}
+span.class {
+  font-style: italic;
+  position: fixed;
+  top: 60px;
+}
+
+div.class {
+    position: relative;
+}
+
+div.class div.id {
+    background-color: yellow;
+    width: fit-content;
+}
+
+
+div.class span {
+    float: right;
+    display: block;
+}
+div.class div#class {
+    border: 2px solid black;
+}
+
+#class {
+    width: 94%;
+    position: absolute;
+}
+
+div.class div.id,
+div.class div#class {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+div div:nth-child(2):not(div.id) {
+    border: 2px solid black;
+    flex-direction: row-reverse;
+    display: flex;
+    height: 45px;
+}
+#H {
+  border: 2px solid black;
+  /* width: 0.33%; */
+  width: 33.33%;
+  margin-left: 33.33%;
+  text-align: right;
+  
+}
